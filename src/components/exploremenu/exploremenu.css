@@ -1,0 +1,27 @@
+.explore-menu{
+    margin:40px 0;
+}
+
+.explore-menu h2{
+    font-size:32px;
+}
+
+.menu-list{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+.menu-item{
+    background:#fff3f0;
+    padding:15px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.menu-item:hover{
+    background:tomato;
+    color:white;
+}

@@ -1,0 +1,35 @@
+.header {
+  height: 34vw;
+  margin: 30px auto;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4));
+  background-color: tomato;
+  border-radius: 20px;
+  position: relative;
+}
+
+.header-contents {
+  position: absolute;
+  bottom: 10%;
+  left: 6%;
+  color: white;
+}
+
+.header-contents h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.header-contents p {
+  width: 60%;
+  margin-bottom: 20px;
+}
+
+.header-contents button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: tomato;
+  font-size: 16px;
+  cursor: pointer;
+}

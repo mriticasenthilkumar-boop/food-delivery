@@ -1,0 +1,27 @@
+.footer{
+    background:#323232;
+    color:white;
+    padding:50px 8vw;
+    margin-top:80px;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.footer-links{
+    list-style:none;
+}
+
+.footer-links li{
+    margin:10px 0;
+    cursor:pointer;
+}
+
+.footer-copy{
+    text-align:center;
+    margin-top:20px;
+}
